@@ -1,0 +1,17 @@
+# Versions used for every reported number (Python 3.12, CPU)
+torch==2.15.0
+transformers==5.24.0
+accelerate==1.16.0
+sentencepiece==0.2.3
+sacremoses
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+pyarrow==26.0.1
+wordfreq==3.1.1
+indic-transliteration
+python-dotenv==1.2.4
+requests==2.34.2
+psutil
+# optional: quantized GGUF monitors (src/monitor_gguf.py); the prebuilt CPU wheel needs AVX-512
+# llama-cpp-python

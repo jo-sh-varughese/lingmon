@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and machine-local state (keys live in ../.env, outside the repo)
+.env
+*.pem
+*_ed25519*
+gpu/pod_id.txt
+
+# Caches and run logs
+api_cache/
+logs/
+.hf/
+*.tgz
+chunks/
+
+# Large inputs kept outside the repo (see README: Reproduce)
+corpora/
+models/
+*.gguf
+*.parquet

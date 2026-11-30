@@ -1,0 +1,8 @@
+
+Monitor qwen1.5b  alpha=0.05
+cond     res         ntok   AUC AUCpiv | TPR raw(enCal)   FPR | TPR raw TPR piv TPR cmd TPR PCM FPR PCM   rec
+en       high         394 0.835  0.835 |          0.367 0.062 |   0.367   0.367   0.115   0.269   0.079  None
+
+Monitor qwen1.5b  alpha=0.1
+cond     res         ntok   AUC AUCpiv | TPR raw(enCal)   FPR | TPR raw TPR piv TPR cmd TPR PCM FPR PCM   rec
+en       high         394 0.835  0.835 |          0.514 0.113 |   0.514   0.514   0.177   0.425   0.129  None
